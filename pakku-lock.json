@@ -4,7 +4,7 @@
         "26.3"
     ],
     "loaders": {
-        "fabric": "0.19.3"
+        "fabric": "0.20.1"
     },
     "projects": [
         {
@@ -1559,164 +1559,6 @@
             ]
         },
         {
-            "pakku_id": "4qnvmQkoESq1VXRS",
-            "type": "RESOURCE_PACK",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "low-on-fire",
-                "modrinth": "low-on-fire"
-            },
-            "name": {
-                "curseforge": "Low On Fire",
-                "modrinth": "Low On Fire"
-            },
-            "id": {
-                "curseforge": "580683",
-                "modrinth": "RRxvWKNC"
-            },
-            "redistributable": false,
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "LowOnFire v26.2§8.zip",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.2-pre1",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.5-pre1",
-                        "1.20.5-pre2",
-                        "1.20.5-pre3",
-                        "1.20.6",
-                        "1.21",
-                        "1.21.1",
-                        "1.21.10",
-                        "1.21.11",
-                        "1.21.2",
-                        "1.21.2-pre1",
-                        "1.21.2-pre2",
-                        "1.21.3",
-                        "1.21.4",
-                        "1.21.5",
-                        "1.21.6",
-                        "1.21.7",
-                        "1.21.8",
-                        "1.21.9",
-                        "23w31a",
-                        "23w32a",
-                        "23w33a",
-                        "23w35a",
-                        "23w42a",
-                        "23w43a",
-                        "23w43b",
-                        "23w44a",
-                        "23w45a",
-                        "23w46a",
-                        "24w03a",
-                        "24w03b",
-                        "24w04a",
-                        "24w05a",
-                        "24w05b",
-                        "24w06a",
-                        "24w07a",
-                        "24w09a",
-                        "24w10a",
-                        "24w11a",
-                        "24w12a",
-                        "24w13a",
-                        "24w14a",
-                        "24w14potato",
-                        "24w18a",
-                        "24w19a",
-                        "24w19b",
-                        "24w20a",
-                        "24w33a",
-                        "24w34a",
-                        "24w35a",
-                        "24w36a",
-                        "24w37a",
-                        "24w38a",
-                        "24w39a",
-                        "24w40a",
-                        "24w44a",
-                        "24w45a",
-                        "24w46a",
-                        "26.1",
-                        "26.1.1",
-                        "26.1.2",
-                        "26.2",
-                        "26.2-pre-1",
-                        "26.2-pre-2",
-                        "26.2-pre-3",
-                        "26.2-pre-4",
-                        "26.2-pre-5",
-                        "26.2-pre-6",
-                        "26.2-rc-1",
-                        "26.2-rc-2",
-                        "26.2-snapshot-2",
-                        "26.2-snapshot-3",
-                        "26.2-snapshot-4",
-                        "26.2-snapshot-5",
-                        "26.2-snapshot-6",
-                        "26.2-snapshot-7",
-                        "26.2-snapshot-8",
-                        "26.3",
-                        "26.3-pre-1",
-                        "26.3-pre-2",
-                        "26.3-pre-3",
-                        "26.3-rc-1",
-                        "26.3-rc-2",
-                        "26.3-rc-3",
-                        "26.3-snapshot-1",
-                        "26.3-snapshot-10",
-                        "26.3-snapshot-2",
-                        "26.3-snapshot-3",
-                        "26.3-snapshot-4",
-                        "26.3-snapshot-5",
-                        "26.3-snapshot-6",
-                        "26.3-snapshot-7",
-                        "26.3-snapshot-8",
-                        "26.3-snapshot-9"
-                    ],
-                    "loaders": [
-                        "minecraft"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire v26.2§8.zip",
-                    "id": "yQdcUfnr",
-                    "parent_id": "RRxvWKNC",
-                    "hashes": {
-                        "sha512": "713a20a8171c8249c30d9eb72342162754c627c7a86dc0971cb555faf43c322c181fd5546e0c770fc9ae922161ee846a7af951267c1d9a8a75af466a17e19d5e",
-                        "sha1": "96932a034fff4cd0cad08ba12db730450c4772da"
-                    },
-                    "required_dependencies": [],
-                    "size": 42760,
-                    "date_published": "2026-06-19T12:38:41.458666Z"
-                },
-                {
-                    "type": "curseforge",
-                    "file_name": "LowOnFire v26.1§8.zip",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7825/035/LowOnFire v26.1§8.zip",
-                    "id": "7825035",
-                    "parent_id": "580683",
-                    "hashes": {
-                        "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
-                        "md5": "2da4bdc3e7f15a32aa1b4f17a4c4a7ad"
-                    },
-                    "required_dependencies": [],
-                    "size": 42760,
-                    "date_published": "2026-03-27T22:00:55.440Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "4FcYzGxajLFeMfXa",
             "type": "MOD",
             "side": "CLIENT",
@@ -2412,6 +2254,86 @@
             ]
         },
         {
+            "pakku_id": "m68k5cyaxU07luUq",
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "unique-bright",
+                "modrinth": "unique-bright"
+            },
+            "name": {
+                "curseforge": "Unique Bright",
+                "modrinth": "Unique Bright"
+            },
+            "id": {
+                "curseforge": "1673837",
+                "modrinth": "CY2WmypB"
+            },
+            "redistributable": false,
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Unique-Bright-Lite-1.20.2-26.x.zip",
+                    "mc_versions": [
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "1.21.10",
+                        "1.21.11",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/CY2WmypB/versions/NyDQIWWO/Unique Bright - Lite - 1.20.2-26.x.zip",
+                    "id": "NyDQIWWO",
+                    "parent_id": "CY2WmypB",
+                    "hashes": {
+                        "sha512": "07d6e1b830ff029514a0c3f37823afc647d98cd638b14407bd5b1b359b4f5f32c460bfd967dd2d1037a6592b5f3c588dcb08350df597ae181cb8f4fde5b1e134",
+                        "sha1": "dad3c5c16eba9df918873ea75299d7ff087c58b5"
+                    },
+                    "required_dependencies": [],
+                    "size": 7207871,
+                    "date_published": "2026-11-13T03:24:20.617716Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "Unique-Bright-Lite-1.20.2-26.x.zip",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9585/654/Unique-Bright-Lite-1.20.2-26.x.zip",
+                    "id": "9585654",
+                    "parent_id": "1673837",
+                    "hashes": {
+                        "sha1": "dad3c5c16eba9df918873ea75299d7ff087c58b5",
+                        "md5": "16bbf3b691c462a45a4f44b3be29c6c8"
+                    },
+                    "required_dependencies": [],
+                    "size": 7207871,
+                    "date_published": "2026-11-13T03:29:44Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "otYFtOV9zdhtkgFV",
             "type": "RESOURCE_PACK",
             "side": "CLIENT",
@@ -2431,7 +2353,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Unique Dark - Lite - 1.20.2-26.x.zip",
+                    "file_name": "Unique-Dark-Lite-1.20.2-26.x.zip",
                     "mc_versions": [
                         "1.20.2",
                         "1.20.3",
