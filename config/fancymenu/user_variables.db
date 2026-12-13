@@ -2,13 +2,13 @@ type = user_variables
 
 variable {
   name = is_first_time
-  value = false
+  value = true
   reset_on_launch = false
 }
 
 variable {
   name = is_first_page
-  value = false
+  value = true
   reset_on_launch = false
 }
 
@@ -21,6 +21,12 @@ variable {
 variable {
   name = is_flashback_recording
   value = false
+  reset_on_launch = false
+}
+
+variable {
+  name = server_ip
+  value = buildtheearth.net
   reset_on_launch = false
 }
 
@@ -38,7 +44,7 @@ variable {
 
 variable {
   name = intro_pages
-  value = 1
+  value = 0
   reset_on_launch = false
 }
 
@@ -55,8 +61,14 @@ variable {
 }
 
 variable {
+  name = json_api
+  value = {   "bte-global": {     "name":   "BuildTheEarth.net",     "ip":     "buildtheearth.net",     "invite": "https://discord.gg/a5umxwq6gw"   },   "bte-nyc": {     "name":   "BTE New York City",     "ip":     "nyc.buildtheearth.net",     "invite": "https://discord.gg/nMJMMBR"   },   "bte-usa": {     "name":   "BTE USA",     "ip":     "nabte.net",     "invite": "https://discord.gg/TrKHFDWzhT"   },   "bte-german": {     "name":   "Build The Earth Germany",     "ip":     "bte-germany.de",     "invite": "https://discord.gg/btegermany"   },   "bte-teamcis": {     "name":   "TeamCIS | СНГ",     "ip":     "buildtheearth.ru",     "invite": "https://discord.gg/hwkhefs"   },   "bte-jersey": {     "name":   "Build New Jersey",     "ip":     "hub.andromedacraft.com",     "invite": "https://discord.gg/TQmUQZt"   },   "bte-norbal": {     "name":   "Nordic + Baltic",     "ip":     "nordicbalticbte.net",     "invite": "https://discord.gg/bte-nordic-baltic-692331531456479332"   },   "bte-alps": {     "name":   "Alps BTE (AT/CH/LI)",     "ip":     "mc.alps-bte.com",     "invite": "https://discord.gg/vgkspay"   },   "bte-france": {     "name":   "BTE France",     "ip":     "btefrance.fr",     "invite": "https://discord.gg/Rnd8zukRFC"   },   "bte-benelux": {     "name":   "Build Benelux",     "ip":     "bnlx.buildtheearth.net",     "invite": "https://discord.gg/YCSCjrAkHc"   },   "bte-poland": {     "name":   "BTE Poland",     "ip":     "bte-poland.pl",     "invite": "https://discord.gg/a6cbfnZxTv"   },   "bte-canada": {     "name":   "BTE Canada",     "ip":     "btecanada.net",     "invite": "https://discord.com/servers/buildtheearth-net-690908396404080650"   },   "bte-iberia": {     "name":   "Build Iberia",     "ip":     "ib.buildtheearth.net",     "invite": "https://discord.gg/a8PF9sTfqF"   },   "bte-italia": {     "name":   "Build The Earth Italia (1:1)",     "ip":     "mc.bteitalia.it",     "invite": "https://discord.gg/dMahHCH"   },   "bte-uk": {     "name":   "Build the UK",     "ip":     "btuk.org",     "invite": "https://discord.gg/2k2hM3f"   },   "bte-parks": {     "name":   "BTE Theme Parks",     "ip":     "parks.buildtheearth.net",     "invite": "https://discord.gg/544kmNQ"   },   "bte-czech": {     "name":   "BTE Team Czechoslovakia",     "ip":     "czsk.buildtheearth.net",     "invite": "https://discord.gg/vv8Qaew5wQ"   },   "bte-turkey": {     "name":   "Build The Earth Turkey",     "ip":     "bteturkey.net",     "invite": "https://discord.gg/GJm2B9h"   },   "bte-oceania": {     "name":   "Oceania Build Team",     "ip":     "hub.bteoce.com",     "invite": "https://discord.gg/enk8kJ3"   },   "bte-asean": {     "name":   "BTE ASEAN",     "ip":     "51.79.159.104:25565",     "invite": "https://discord.gg/DNwnKmkQpw"   },   "bte-ireland": {     "name":   "Build The Earth- Republic of Ireland",     "ip":     "mc.bteireland.ie",     "invite": "https://discord.gg/KtWkj9k"   },   "bte-brasil": {     "name":   "BTE Brasil",     "ip":     "buildtheearth.net.br",     "invite": "https://discord.gg/PXMv8wEB4M"   },   "bte-japan": {     "name":   "BTE Japan",     "ip":     "bte-japan.xtremcraft.fr:12013",     "invite": "https://discord.gg/pExkqKVMJn"   },   "bte-hkmu": {     "name":   "BTE Hong Kong-Macau",     "ip":     "play.btehkmu.com",     "invite": "https://discord.gg/rUuKaNu"   },   "bte-balkans": {     "name":   "BTE Balkans",     "ip":     "mc.btebalkans.com",     "invite": "https://discord.gg/fBAfcyg"   },   "bte-chile": {     "name":   "BuildTheEarth Chile",     "ip":     "bteconosur.com",     "invite": "https://discord.gg/Q5Q9nw5ux2"   },   "bte-africa": {     "name":   "Africa Rebuilt",     "ip":     "afr.buildtheearth.net",     "invite": "https://discord.gg/qcjqenDfjC"   },   "bte-middleeast": {     "name":   "BTE Middle East",     "ip":     "me.buildtheearth.net",     "invite": "https://discord.gg/rkrpeuc"   },   "bte-mexico": {     "name":   "BTE Mexico & Central America",     "ip":     "btemexca.net",     "invite": "https://discord.gg/mseJqbc"   },   "bte-argentina": {     "name":   "BTE Argentina",     "ip":     "bteconosur.com",     "invite": "https://discord.gg/csbK2SBHY5"   },   "bte-hungary": {     "name":   "Build Team Hungary",     "ip":     "hun.buildtheearth.net",     "invite": "https://discord.gg/fUxBGMN"   },   "bte-northamerica": {     "name":   "BTE North Latin America",     "ip":     "btenla.net",     "invite": "https://discord.gg/HP4GHRCwvv"   },   "bte-ukraine": {     "name":   "BTE Ukraine",     "ip":     "bteukraine.com",     "invite": "https://discord.gg/J6BnZyQjsx"   },   "bte-korea": {     "name":   "BTE Korea",     "ip":     "buildtheearth.asia",     "invite": "https://discord.gg/HfhDdkhCb8"   },   "bte-israel": {     "name":   "BTE Israel",     "ip":     "buildisrael.es",     "invite": "https://discord.gg/buildisrael-696609608269037568"   },   "bte-peru": {     "name":   "BuildTheEarth: Perú",     "ip":     "bteconosur.com",     "invite": "https://discord.gg/sfmXJB9"   },   "bte-southasia": {     "name":   "BuildTheEarth South Asia",     "ip":     "buildtheearth.net",     "invite": "https://discord.gg/baEF7fK"   },   "bte-china": {     "name":   "BTE Mainland China",     "ip":     "btechina.oddblox.net",     "invite": "https://discord.gg/MFfWWYCx4F"   },   "bte-taiwan": {     "name":   "BTE Taiwan",     "ip":     "mctw.in",     "invite": "https://discord.gg/Ueqj8yr"   },   "bte-paraguay": {     "name":   "Build The Earth Paraguay + Uruguay ",     "ip":     "bteconosur.com",     "invite": "https://discord.gg/3gZJmu6"   },   "bte-bolivia": {     "name":   "BuildTheEarth: Bolivia",     "ip":     "bteconosur.com",     "invite": "https://discord.gg/ZxPazZ6w65"   },   "bte-military": {     "name":   "Military Builders",     "ip":     "buildtheearth.net",     "invite": "https://discord.gg/UtRmY3B"   },   "bte-event": {     "name":   "BTE Event",     "ip":     "event.buildtheearth.net",     "invite": "https://discord.gg/a5umxwq6gw"   },    "data": [     {"id": "bte-global",        "ip": "buildtheearth.net"},     {"id": "bte-nyc",           "ip": "nyc.buildtheearth.net"},     {"id": "bte-usa",           "ip": "nabte.net"},     {"id": "bte-german",        "ip": "bte-germany.de"},     {"id": "bte-teamcis",       "ip": "buildtheearth.ru"},     {"id": "bte-jersey",        "ip": "hub.andromedacraft.com"},     {"id": "bte-norbal",        "ip": "nordicbalticbte.net"},     {"id": "bte-alps",          "ip": "mc.alps-bte.com"},     {"id": "bte-france",        "ip": "btefrance.fr"},     {"id": "bte-benelux",       "ip": "bnlx.buildtheearth.net"},     {"id": "bte-poland",        "ip": "bte-poland.pl"},     {"id": "bte-canada",        "ip": "btecanada.net"},     {"id": "bte-iberia",        "ip": "ib.buildtheearth.net"},     {"id": "bte-italia",        "ip": "mc.bteitalia.it"},     {"id": "bte-uk",            "ip": "btuk.org"},     {"id": "bte-parks",         "ip": "parks.buildtheearth.net"},     {"id": "bte-czech",         "ip": "czsk.buildtheearth.net"},     {"id": "bte-turkey",        "ip": "bteturkey.net"},     {"id": "bte-oceania",       "ip": "hub.bteoce.com"},     {"id": "bte-asean",         "ip": "asean.buildtheearth.net"},     {"id": "bte-ireland",       "ip": "mc.bteireland.ie"},     {"id": "bte-brasil",        "ip": "buildtheearth.net.br"},     {"id": "bte-japan",         "ip": "bte-japan.xtremcraft.fr:12013"},     {"id": "bte-hkmu",          "ip": "play.btehkmu.com"},     {"id": "bte-balkans",       "ip": "mc.btebalkans.com"},     {"id": "bte-chile",         "ip": "bteconosur.com"},     {"id": "bte-africa",        "ip": "afr.buildtheearth.net"},     {"id": "bte-middleeast",    "ip": "me.buildtheearth.net"},     {"id": "bte-mexico",        "ip": "btemexca.net"},     {"id": "bte-argentina",     "ip": "bteconosur.com"},     {"id": "bte-hungary",       "ip": "hun.buildtheearth.net"},     {"id": "bte-northamerica",  "ip": "btenla.net"},     {"id": "bte-ukraine",       "ip": "bteukraine.com"},     {"id": "bte-korea",         "ip": "buildtheearth.asia"},     {"id": "bte-israel",        "ip": "buildisrael.es"},     {"id": "bte-peru",          "ip": "bteconosur.com"},     {"id": "bte-southasia",     "ip": "buildtheearth.net"},     {"id": "bte-china",         "ip": "btechina.oddblox.net"},     {"id": "bte-taiwan",        "ip": "mctw.in"},     {"id": "bte-paraguay",      "ip": "bteconosur.com"},     {"id": "bte-bolivia",       "ip": "bteconosur.com"},     {"id": "bte-military",      "ip": "buildtheearth.net"},     {"id": "bte-event",         "ip": "event.buildtheearth.net"}     ] }
+  reset_on_launch = false
+}
+
+variable {
   name = current_server
-  value = bte-admin
+  value = bte-global
   reset_on_launch = false
 }
 

@@ -1,2 +1,9 @@
 type = listener_instances
 
+listener_instance {
+  listener_instance_identifier = 2cc84a98-61d2-4d64-ab13-6c08391a013a-1796550866495
+  listener_provider_identifier = start_joining_server
+  listener_instance_action_script_identifier = 0b036cd7-c63d-45bf-b793-e2275802cd22-1796550866495
+  [executable_action_instance:e6fcb525-5c0a-42b9-9828-0b3e39159d1e-1796550887478][action_type:set_variable] = server_ip:$$server_ip
+  [executable_block:0b036cd7-c63d-45bf-b793-e2275802cd22-1796550866495][type:generic] = [executables:e6fcb525-5c0a-42b9-9828-0b3e39159d1e-1796550887478;]
+}
