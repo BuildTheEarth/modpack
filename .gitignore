@@ -26,3 +26,6 @@ pakku.jar
 /Distant_Horizons_server_data/
 /journeymap/data/
 /servers.dat_old
+/usercache.json
+/openminemap/
+/debug/

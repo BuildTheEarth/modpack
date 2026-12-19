@@ -170,7 +170,8 @@
       "buildtheearth.asia": "https://api.mcsrvstat.us/icon/buildtheearth.asia",
       "btechina.oddblox.net": "https://api.mcsrvstat.us/icon/btechina.oddblox.net",
       "mctw.in": "https://api.mcsrvstat.us/icon/mctw.in",
-      "asean.buildtheearth.net": "https://api.mcsrvstat.us/icon/asean.buildtheearth.net"
+      "asean.buildtheearth.net": "https://api.mcsrvstat.us/icon/asean.buildtheearth.net",
+      "bte-korea.net": "https://api.mcsrvstat.us/icon/bte-korea.net"
     },
     "dynamicVariables": {
       "mods": "{general.mods} Mod(s)",

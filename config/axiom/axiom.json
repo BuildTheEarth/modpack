@@ -204,6 +204,7 @@
       "subcategories": {}
     },
     "customDowngradeSuggestions": {},
+    "allowedImageAnnotationHosts": [],
     "invertCameraRotate": false,
     "useCenterOfScreenForArcball": false,
     "pickBlockDrag": true,

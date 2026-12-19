@@ -222,12 +222,14 @@ key_key.journeymap.zoom_in:key.keyboard.equal
 key_key.journeymap.fullscreen.north:key.keyboard.up
 key_key.journeymap.fullscreen_waypoints:key.keyboard.n
 key_key.journeymap.toggle_render_waypoints_world:key.keyboard.unknown
+key_key.journeymap.hold_entity_names:key.keyboard.tab
 key_key.journeymap.fullscreen.east:key.keyboard.right
 key_key.journeymap.zoom_out:key.keyboard.minus
 key_key.journeymap.create_waypoint:key.keyboard.b
 key_key.journeymap.fullscreen.disable_buttons:key.keyboard.unknown
 key_key.journeymap.minimap_type:key.keyboard.left.bracket
 key_key.journeymap.fullscreen_create_waypoint:key.keyboard.b
+key_key.journeymap.minimap_hold:key.keyboard.unknown
 key_key.journeymap.fullscreen.west:key.keyboard.left
 key_key.journeymap.toggle_waypoints:key.keyboard.unknown
 key_key.journeymap.fullscreen_chat_position:key.keyboard.c
