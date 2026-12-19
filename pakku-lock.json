@@ -461,6 +461,76 @@
             ]
         },
         {
+            "pakku_id": "fnVqATzj1sa41lz0",
+            "pakku_links": [
+                "Vr7MQUhY0mfm277p"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "chatpatches",
+                "modrinth": "chatpatches"
+            },
+            "name": {
+                "curseforge": "Chat Patches",
+                "modrinth": "Chat Patches"
+            },
+            "id": {
+                "curseforge": "560042",
+                "modrinth": "MOqt4Z5n"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "chatpatches-8.0.0+26.3-fabric.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/MOqt4Z5n/versions/aX8lmXzZ/chatpatches-8.0.0+26.3-fabric.jar",
+                    "id": "aX8lmXzZ",
+                    "parent_id": "MOqt4Z5n",
+                    "hashes": {
+                        "sha512": "be1327a7f28e531e8e1e2b00959ed7a935b5b6d8e8518d1ebe8598c7609baef15e336ef4ef743856b61a50acd5edd1e1f55bfd12f6db5f8e5e803f1e91f675cf",
+                        "sha1": "c26db971a527dd4b3f7ad3c0f9d16c8ce0e8cd98"
+                    },
+                    "required_dependencies": [
+                        "1eAoo2KR",
+                        "P7dR8mSH"
+                    ],
+                    "size": 1542732,
+                    "date_published": "2026-10-04T17:13:52.122050Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "chatpatches-8.0.0+26.3-fabric.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9061/15/chatpatches-8.0.0+26.3-fabric.jar",
+                    "id": "9061015",
+                    "parent_id": "560042",
+                    "hashes": {
+                        "sha1": "c26db971a527dd4b3f7ad3c0f9d16c8ce0e8cd98",
+                        "md5": "1014dedcdeb3c3985f6553a7d76780ee"
+                    },
+                    "required_dependencies": [
+                        "306612",
+                        "667299"
+                    ],
+                    "size": 1542732,
+                    "date_published": "2026-10-04T17:13:48.760Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "WDclbKds80NMB99E",
             "type": "MOD",
             "side": "BOTH",
@@ -1751,72 +1821,6 @@
             ]
         },
         {
-            "pakku_id": "ufo3SU0qgNuoK9vf",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "morechathistory",
-                "modrinth": "morechathistory"
-            },
-            "name": {
-                "curseforge": "More Chat History",
-                "modrinth": "More Chat History"
-            },
-            "id": {
-                "curseforge": "518319",
-                "modrinth": "8qkXwOnk"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "morechathistory-2.0.0.jar",
-                    "mc_versions": [
-                        "26.1",
-                        "26.1.1",
-                        "26.1.2",
-                        "26.2",
-                        "26.3",
-                        "26.4"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/qpDhYv1Y/morechathistory-2.0.0.jar",
-                    "id": "qpDhYv1Y",
-                    "parent_id": "8qkXwOnk",
-                    "hashes": {
-                        "sha512": "e85558f3effe8baee6394b61f48981989d22e181a3b8772c0f521022914d4c3603785e0e23a8df4a5e6ce9407c6abb8cf7d73183901908227a5623daadf30d67",
-                        "sha1": "6ce97845f93090dd7556b6e64bb7d63e126b83b4"
-                    },
-                    "required_dependencies": [],
-                    "size": 3773,
-                    "date_published": "2026-03-24T21:14:04.438187Z"
-                },
-                {
-                    "type": "curseforge",
-                    "file_name": "morechathistory-2.0.0.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7807/306/morechathistory-2.0.0.jar",
-                    "id": "7807306",
-                    "parent_id": "518319",
-                    "hashes": {
-                        "sha1": "6ce97845f93090dd7556b6e64bb7d63e126b83b4",
-                        "md5": "89baaf10d39c96e70460765738afb201"
-                    },
-                    "required_dependencies": [],
-                    "size": 3773,
-                    "date_published": "2026-03-24T21:15:33.320Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "0rerbC4Ie7NSd6E0",
             "type": "MOD",
             "side": "CLIENT",
@@ -2685,6 +2689,71 @@
                     "required_dependencies": [],
                     "size": 804549,
                     "date_published": "2026-09-26T10:34:50.970Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Vr7MQUhY0mfm277p",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "yacl",
+                "modrinth": "yacl"
+            },
+            "name": {
+                "curseforge": "YetAnotherConfigLib",
+                "modrinth": "YetAnotherConfigLib (YACL)"
+            },
+            "id": {
+                "curseforge": "667299",
+                "modrinth": "1eAoo2KR"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+                    "id": "GAdyZJj9",
+                    "parent_id": "1eAoo2KR",
+                    "hashes": {
+                        "sha512": "1972859c87846bccbb40cd5c13ca82ffd4542d403b22cac49c073ce8dceebbf7e0b100cb2531170fa1c00b887d0559603bc253321e80e54488a40772bb2eef2d",
+                        "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1127152,
+                    "date_published": "2026-12-09T02:14:50.020726Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "yet_another_config_lib_v3-3.9.12-26.3-fabric.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10154/154/yet_another_config_lib_v3-3.9.12-26.3-fabric.jar",
+                    "id": "10154154",
+                    "parent_id": "667299",
+                    "hashes": {
+                        "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
+                        "md5": "e9b83b0301cdad63cb68881de6089d0a"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 1127152,
+                    "date_published": "2026-12-09T02:14:46.763Z"
                 }
             ]
         }
