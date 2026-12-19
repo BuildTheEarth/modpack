@@ -13,6 +13,8 @@
 ### Changed
 
 * Enabled FancyMenu modpack-mode to hide configuration ui's
+* Updated to Minecraft 26.3
+* Switched from ViaVersion, ViaBackwards and ViaRewind to ViaFabricPlus
 
 ## 0.2.0
 

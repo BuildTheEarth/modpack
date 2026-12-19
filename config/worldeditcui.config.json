@@ -2,6 +2,7 @@
   "debugMode": false,
   "promiscuous": false,
   "clearAllOnKey": false,
+  "hideObstructedLines": true,
   "cuboidGridColor": "#CC4C4CCC",
   "cuboidEdgeColor": "#CC3333CC",
   "cuboidFirstPointColor": "#33CC33CC",

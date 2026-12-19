@@ -4,3 +4,28 @@
 # Pakku
 build/
 pakku.jar
+
+# Live Instance
+/mods/
+/shaderpacks/
+/hotbar.nbt
+/resourcepacks
+/servers.dat
+/command_history.txt
+/logs/
+/.fabric/
+/data/
+/downloads/
+/fancymenu_data/
+/journeymap/icon/
+/journeymap/journeymap.log
+/openminemap/apiKeys.txt
+/openminemap/searchHistory.json
+/openminemap/waypoints.json
+/realms_persistence.json
+/Distant_Horizons_server_data/
+/journeymap/data/
+/servers.dat_old
+/usercache.json
+/openminemap/
+/debug/

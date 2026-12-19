@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "id": "my_profile_561296",
+  "title": "BuildTheEarth 26.3",
+  "version": "0.3.0",
+  "authors": [
+    "CHR7S",
+    "Codestian",
+    "Tintinkung"
+  ],
+  "description": "Menu customization for BuildTheEarth modpack",
+  "issue_tracker_url": "https://github.com/BuildTheEarth/modpack/issues",
+  "fancymenu_version": "3.10.0",
+  "links": [
+    {
+      "type": "discord",
+      "url": "https://go.buildtheearth.net/dc"
+    },
+    {
+      "type": "website",
+      "url": "https://buildtheearth.net/"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/BuildTheEarth/modpack"
+    },
+    {
+      "type": "modrinth",
+      "url": "https://modrinth.com/modpack/buildtheearth"
+    }
+  ]
+}

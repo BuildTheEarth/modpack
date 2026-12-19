@@ -21,6 +21,7 @@ B:allow_game_intro_skip = 'false';
 S:game_intro_animation_name = '';
 F:game_intro_volume = '1.0';
 S:custom_game_intro_skip_text = '';
+B:game_intro_ignore_animation_loops = 'true';
 
 
 ##[window]
@@ -28,7 +29,7 @@ S:custom_game_intro_skip_text = '';
 B:show_custom_window_icon = 'true';
 S:custom_window_icon_macos = '/config/fancymenu/assets/icons/logomac.icns';
 S:custom_window_icon_32 = '/config/fancymenu/assets/icons/logo32.png';
-S:custom_window_title = 'BuiltTheEarth - v0.2.1';
+S:custom_window_title = 'BuildTheEarth - v{"placeholder":"json","values":{"source":"/config/fancymenu/profile.json","json_path":"$.version"}}';
 S:custom_window_icon_16 = '/config/fancymenu/assets/icons/logo16.png';
 
 
@@ -42,12 +43,14 @@ S:global_button_background_inactive = '';
 B:global_button_background_nine_slice = 'true';
 S:global_button_label_hover_color = '';
 F:global_slider_label_scale = '1.0';
+S:global_button_click_sound_channel = 'master';
 S:global_button_label_base_color = '';
 S:global_button_click_sound = '[source:local]/config/fancymenu/assets/release.ogg';
 S:global_slider_label_base_color = '';
 B:global_button_label_underline_on_hover = 'false';
 I:global_button_background_nine_slice_border_right = '5';
 I:global_slider_background_nine_slice_border_top = '5';
+S:global_button_label_alignment = 'centered';
 I:global_slider_handle_nine_slice_border_top = '5';
 I:global_slider_handle_nine_slice_border_bottom = '5';
 F:global_button_label_scale = '1.0';
@@ -68,13 +71,17 @@ B:global_slider_label_underline_on_hover = 'false';
 B:global_slider_handle_nine_slice = 'true';
 I:global_button_background_nine_slice_border_left = '5';
 B:global_button_background_transparent = 'false';
+B:show_achievement_toasts = 'true';
 B:seamless_world_loading = 'false';
+F:global_button_click_sound_volume = '1.0';
 B:global_slider_background_transparent = 'false';
+S:global_slider_label_alignment = 'centered';
 S:global_slider_handle_normal = '[source:local]/config/fancymenu/assets/textures/slider.png';
 I:global_slider_background_nine_slice_border_right = '5';
 S:global_background_panorama = '';
 I:global_slider_handle_nine_slice_border_left = '5';
 S:global_menu_background_texture = '';
+B:global_menu_background_preserve_aspect_ratio = 'true';
 
 
 ##[multiplayer_screen]
@@ -150,6 +157,6 @@ L:requirement_caching_duration_ms = '0';
 
 B:mcp_server_enabled = 'false';
 B:dev_pip_window_debug = 'false';
-B:dev_force_mcef_missing = 'false';
 B:dev_force_watermedia_missing = 'false';
+B:dev_force_rinku_missing = 'false';
 I:mcp_server_port = '48561';

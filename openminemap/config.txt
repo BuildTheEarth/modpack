@@ -6,14 +6,17 @@ HudCompassX : 10
 HudCompassY : 96
 HudCompassWidth : 144
 TileMapUrl : OpenStreetMap
+RasterOverlays : 
+RasterVisibilities : 
+RasterOpacities : 
 ArtificialZoom : off
 SnapAngle : 
-RightClickMenuUses : /tpll
+TeleportMethod : dynamic
 ReverseScroll : off
 ShowPlayers2 : all
 ShowDirectionIndicators2 : all
 AltitudeShading : on
-ZoomStrength : 0.40
+ZoomStrength2 : 0.40
 HoverNames : show
 InterfaceOpacity : 0.50
 PlayerSize : normal
@@ -21,9 +24,14 @@ WaypointSize : normal
 ConnectionStatus : hide
 TileScale : 128
 ClaimsRendering : off
+HiddenClaims : off
 HudmapBorder : show
 ShowCompass : show
 TextColor : #FFFFFF
+WebOptions : gm,osm,bte,mpy
+TeleportIntercept : off
+ButtonStyle : texture
+DistortionDisplay : off
 §claimstoggle : true
 §hudtoggle : true
 §hudenabled : true
@@ -32,6 +40,10 @@ TextColor : #FFFFFF
 §fslastx : 1856217.7174251433
 §fslasty : 1192732.1727700618
 §fslasttilesize : 110
+§rasterwarningaccepted : false
+§firstsessiontipgiven : false
 ShowDeveloperOptions : false
 DisableWebRequests : false
 ShowMemoryCacheSize : false
+AltInfoTooltip : false
+LogHttpRequests : false
