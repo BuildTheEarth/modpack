@@ -2174,7 +2174,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = true
-  description = Change your Server compatible Minecarft Version in here, with ViaFabricPlus!
+  description = Change your Server compatible Minecraft Version in here, with ViaFabricPlus!
   navigatable = true
   widget_active_state_requirement_container_identifier = 0c5be351-f599-41e0-bad5-6a0ccdb28678-1781215015723
   [loading_requirement_container_meta:0c5be351-f599-41e0-bad5-6a0ccdb28678-1781215015723] = [groups:][instances:]
